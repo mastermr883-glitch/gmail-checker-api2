@@ -1,0 +1,8 @@
+{
+  "name": "gmail-checker-vercel",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sparticuz/chromium": "^122.0.0",
+    "puppeteer-core": "^22.0.0"
+  }
+}
